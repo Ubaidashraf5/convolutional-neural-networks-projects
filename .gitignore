@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large model files (keep tracked via Git LFS or download separately)
+*.h5
+*.mat
+*.pb
+*.gz
+variables/
+
+# Virtual environments
+venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
